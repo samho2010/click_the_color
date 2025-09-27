@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click the color</title>
+    <style>
+        body { font-family: sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; background:#f4f6fb; }
+        .game { background:white; padding:16px; border:1px solid #ddd; border-radius:12px; width:320px; }
+        h1 { font-size:18px; margin:0 0 8px; }
+        .row { display:flex; gap:8px; margin:12px 0; }
+        .box { flex:1; height:80px; border-radius:8px; cursor:pointer; border:2px solid transparent; }
+        .box:focus { outline:none; border-color:#333; }
+        .info { font-size:14px; color:#333; display:flex; justify-content:space-between; }
+        button { width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; background:#eee; cursor:pointer; }
+    </style>
+</head>
+<body>
+  <div class="game">
+        <h1 id="prompt">Press Start</h1>
+        <div class="row" id="row"></div>
+        <div class= "info">
+            <span id="score">Score: 0</span>
+            <span id="score">Score: 0/5</span>
+        </div>
+        <button id= "start">Start</button>
+  </div>  
+  <script>
+    const COLORS = [
+        {name: 'RED', hex: '#e53935'}
+        {name: 'BLUE', hex: '#1e88e5'}
+        {name: 'GREEN', hex: '#43a047'}
+    ]
+const promptEL = document.getElementById ('prompt')
+const rowEL = document.getElementById('row')
+const scoreEl = document.getElementById('score')
+
+
+  </script>
+</body>
+</html>
